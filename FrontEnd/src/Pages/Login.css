@@ -1,0 +1,69 @@
+/* src/Pages/Login.css */
+
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-left {
+  flex: 1;
+  background-color: #f5f7fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: left;
+}
+
+.login-right {
+  flex: 1;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.login-form-box {
+  max-width: 400px;
+  width: 100%;
+}
+
+.signup-link {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.forgot-text {
+  text-align: right;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+
+.login-button {
+  background-color: #0a0d1f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #191f36;
+}
+
+.quote {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-bottom: 20px;
+}

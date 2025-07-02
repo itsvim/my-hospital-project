@@ -1,0 +1,63 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f7fa;
+  margin: 0;
+  padding: 20px;
+}
+
+.availability-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 98%;
+  margin: auto;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.availability-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #004080;
+}
+
+.availability-form table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.availability-form th, .availability-form td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+  font-size: 14px;
+}
+
+.availability-form th {
+  background: #d9ecff;
+  color: #003366;
+}
+
+.availability-form input,
+.availability-form select {
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+.add-btn {
+  margin-top: 15px;
+  background-color: #28a745;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+}
+
+.add-btn:hover {
+  background-color: #218838;
+}

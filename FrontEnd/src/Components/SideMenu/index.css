@@ -1,0 +1,36 @@
+.sidemenu-container {
+  height: 100vh;
+  background-color: white;
+  border-right: 1px solid #e0e0e0;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.03);
+}
+
+.sidemenu {
+  font-size: 15px;
+  font-weight: 500;
+  background-color: transparent;
+  padding-top: 20px;
+}
+
+.sidemenu .ant-menu-item {
+  margin: 8px 0;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: all 0.2s ease;
+}
+
+.sidemenu .ant-menu-item:hover {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+
+.sidemenu .ant-menu-item-selected {
+  background-color: #bae7ff !important;
+  color: #0050b3 !important;
+}
+
+.sidemenu .ant-menu-item .anticon {
+  font-size: 18px;
+  margin-right: 12px;
+  vertical-align: middle;
+}

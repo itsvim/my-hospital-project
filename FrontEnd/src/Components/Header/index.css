@@ -1,0 +1,63 @@
+/* Main header container */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: white; /* Full white background */
+  color: #333; /* Text color */
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ddd; /* Bottom line */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Optional subtle shadow */
+}
+
+/* Left section: Logo + menu */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Logo image */
+.logo-img {
+  height: 70px;
+}
+
+/* Center section: Search + DateTime */
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+/* Date and time display */
+.datetime {
+  font-size: 16px;
+  color: #555;
+  font-weight: bold; /* ✅ Make text bold */
+  white-space: nowrap;
+}
+
+/* Right section: Login + icons */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Login button */
+.login-btn {
+  color: #333;
+  font-weight: bold;
+  background: transparent;
+  border: none;
+}
+
+.login-btn:hover {
+  color: #1890ff;
+  cursor: pointer;
+}
