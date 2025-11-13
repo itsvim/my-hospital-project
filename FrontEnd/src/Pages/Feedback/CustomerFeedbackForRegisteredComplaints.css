@@ -1,0 +1,230 @@
+body {
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.75em;
+    font-weight: 400;
+    line-height: 1.42857143;
+    margin: 0;
+}
+a {
+    color: #1565c0;
+    text-decoration: none;
+}
+a:focus,
+input.btn:focus {
+    outline: 0;
+}
+a.text-link {
+    color: #fff;
+}
+a.text-link:hover {
+    color: #f90;
+}
+.grey {
+    background: #999 !important;
+    color: #fff !important;
+}
+.grey:hover {
+    background: #888;
+    color: #fff !important;
+}
+.green {
+    background: #030 !important;
+    color: #fff !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+}
+.green:hover {
+    background: #020;
+    color: #fff !important;
+}
+.btn {
+    padding: 9px 15px !important;
+    border: none !important;
+    cursor: pointer;
+    border-radius: 0 !important;
+    height: 35px;
+    background-color: #1565C0;
+    color: white;
+    transition: background 0.5s;
+}
+.left-mspace {
+    margin-left: 10px;
+}
+.required {
+    color: #f73733;
+}
+.container {
+    max-width: 1180px;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin: 0 auto;
+}
+.row {
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.col-12 { width: 100%; float: left; padding: 0 15px; }
+.col-9 { width: 75%; float: left; padding: 0 15px; }
+.col-7 { width: 58.33333333%; float: left; padding: 0 15px; }
+.col-6 { width: 50%; float: left; padding: 0 15px; }
+.col-5 { width: 41.66666667%; float: left; padding: 0 15px; }
+
+.logo-container { width: 40%; }
+.logo-container .logo-part-1 { float: left; }
+.logo-container .logo-part-2 { float: left; margin: 15px 0 0 10px; }
+.navigation-container { width: 60%; margin-top: 30px; }
+
+.clear { clear: both; }
+.fright { float: right; }
+.mar-top-15 { margin-top: 15px; }
+.no-border { border: none !important; }
+.no-margin { margin: 0 !important; }
+
+/* Header navigation menu */
+#cssmenu,
+#cssmenu ul,
+#cssmenu ul li,
+#cssmenu ul li a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    list-style: none;
+    display: block;
+    position: relative;
+    box-sizing: border-box;
+}
+#cssmenu {
+    width: 100%;
+    background: #fff;
+    line-height: 1;
+}
+#cssmenu > ul > li {
+    float: left;
+    padding: 10px 0;
+}
+#cssmenu > ul > li > a {
+    padding: 0 7px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000;
+    transition: color 0.2s ease;
+}
+#cssmenu > ul > li.active > a,
+#cssmenu > ul > li:hover > a {
+    color: #1565c0;
+}
+
+/* Complaint bar */
+ul.complaint-bar {
+    margin: 20px 0 10px 0;
+    padding: 0;
+}
+ul.complaint-bar li {
+    display: inline;
+}
+ul.complaint-bar li a {
+    float: left;
+    width: 25%;
+    margin: 0 0 20px;
+    background: #f4f4f4;
+    color: #000;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    overflow: hidden;
+}
+ul.complaint-bar li a:hover {
+    background: #e4e4e4;
+}
+ul.complaint-bar li.active a {
+    background: #1976D2;
+    color: #fff;
+}
+
+/* Breadcrumb */
+.breadcrump ul {
+    margin: 0 0 20px;
+    padding: 0;
+    background: #eee;
+    height: 30px;
+    display: block;
+    overflow: hidden;
+}
+.breadcrump ul li {
+    list-style: none;
+    display: inline;
+    line-height: 30px;
+}
+.breadcrump ul li a {
+    padding-right: 15px;
+    margin-right: 5px;
+}
+.breadcrump ul li a.icon-home {
+    width: 40px;
+    height: 30px;
+    background: url(../../assets/FeedbackComplaints/sprite_3.png) 0 -651px no-repeat;
+    float: left;
+    margin: 0 10px 0 0;
+    text-indent: -99999px;
+}
+
+/* Form styles */
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 5px;
+    font-size: 12px;
+}
+.form-control {
+    color: #000;
+    display: block;
+    height: 35px;
+    width: 100%;
+    background: #fafafa;
+    border: 1px solid #e4e4e4;
+    border-radius: 0;
+    padding: 5px 10px;
+    box-shadow: none;
+}
+.form-group textarea.form-control {
+    resize: none;
+    height: 100px;
+    padding: 5px;
+}
+
+/* Footer */
+.footer-copyright-2 {
+    background: #333;
+    padding: 10px 0 5px;
+    color: #999;
+     position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+.ssl-img-container {
+    float: left;
+    margin: 0;
+}
+
+/* Misc */
+.inner-content-container h4 {
+    color: #1565c0;
+    line-height: 24px;
+    font-size: 1.5em;
+}
+.report-image-right img {
+    height: auto !important;
+}
+@media screen and (max-width: 639px) {
+    .container { width: 96%; }
+    .header .logo-container,
+    .header .navigation-container,
+    .general-form,
+    .report-image-right { width: 100%;}
+}

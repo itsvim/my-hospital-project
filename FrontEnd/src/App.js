@@ -7,7 +7,10 @@ import EmergencyAlerts from "./Pages/EmergencyAlerts";
 import TNHospitalMapView from "./Pages/TNHospitalMapView";
 import DoctorNurseAvailability from "./Pages/DoctorNurseAvailability";
 import MedicalInventory from "./Pages/MedicalInventory";
-import FeedbackComplaintsSummary from "./Pages/FeedbackComplaintsSummary";
+import RegisterComplaint from './Pages/Feedback/RegisterComplaint';
+import ComplaintStatus from './Pages/Feedback/ComplaintStatus';
+import CustomerFeedbackForRegisteredComplaints from "./Pages/Feedback/CustomerFeedbackForRegisteredComplaints";
+import FeedbackComplaintsSummary from "./Pages/Feedback/FeedbackComplaintsSummary";
 import LiveRefreshControls from "./Pages/LiveRefreshControls";
 import Ariyalur from './Pages/Ariyalur';
 import LandingPage from "./Pages/LandingPage";
@@ -31,7 +34,10 @@ function App() {
       <Route path="/Doctor-Nurse-Availability" element={<DoctorNurseAvailability />} />
       <Route path="/Medical-Inventory" element={<MedicalInventory />} />
       
-     <Route path="/feedback" element={<FeedbackComplaintsSummary />} />
+      <Route path="/register-complaint" element={<RegisterComplaint />} />
+      <Route path="/complaint-status" element={<ComplaintStatus />} />
+      <Route path="/customer-feedback-for-registered-complaints" element={<CustomerFeedbackForRegisteredComplaints />} />
+      <Route path="/feedback" element={<FeedbackComplaintsSummary />} />
       <Route path="/live-refresh" element={<LiveRefreshControls />} />
       <Route path="/tn-hospital-map-view" element={<TNHospitalMapView />} />
     </Routes>
